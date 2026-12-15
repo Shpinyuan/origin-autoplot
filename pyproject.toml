@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "origin-autoplot"
+version = "0.1.0"
+description = "Script OriginLab Origin from Python: closed-box styling, verified exports, no hidden-instance text artifacts"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["originpro", "pandas"]
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+
+[project.scripts]
+origin-autoplot = "origin_autoplot.cli:main"
+
+[tool.setuptools]
+packages = ["origin_autoplot"]
